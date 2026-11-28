@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+data_local.xlsx
+*.json
+__pycache__/
+du_lieu_khoi_tao.xlsx
+Ke_Hoach*.xlsx
